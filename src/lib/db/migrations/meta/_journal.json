@@ -15,6 +15,13 @@
       "when": 1753662012065,
       "tag": "0001_polite_stardust",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1753744230649,
+      "tag": "0002_eager_dragon_man",
+      "breakpoints": true
     }
   ]
 }

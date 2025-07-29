@@ -1,4 +1,4 @@
-import { setUser } from "src/config";
+import { User } from "src/lib/db/schema";
 
 export type CommandHandler = (
   cmdName: string,
@@ -27,3 +27,9 @@ export async function runCommand(
 
   await handler(cmdName, ...args);
 }
+
+export type UserCommandHandler = (
+  cmdName: string,
+  user: User,
+  ...args: string[]
+) => Promise<void> | void;
