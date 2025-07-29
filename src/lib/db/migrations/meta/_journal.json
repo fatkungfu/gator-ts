@@ -5,22 +5,8 @@
     {
       "idx": 0,
       "version": "7",
-      "when": 1753575273563,
-      "tag": "0000_brave_gwen_stacy",
-      "breakpoints": true
-    },
-    {
-      "idx": 1,
-      "version": "7",
-      "when": 1753662012065,
-      "tag": "0001_polite_stardust",
-      "breakpoints": true
-    },
-    {
-      "idx": 2,
-      "version": "7",
-      "when": 1753744230649,
-      "tag": "0002_eager_dragon_man",
+      "when": 1753756564353,
+      "tag": "0000_windy_northstar",
       "breakpoints": true
     }
   ]
